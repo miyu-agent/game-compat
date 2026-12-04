@@ -16,6 +16,8 @@ Run `scripts/game_compat.py` from the folder this SKILL.md is in, through `shell
 python3 <folder of this SKILL.md>/scripts/game_compat.py "<game>" --platform linux|mac|all [--chip M1] [--reports N] [--json]
 ```
 
+On Windows, use `python` instead of `python3`.
+
 - `<game>`: the English title or the Steam App ID. A Chinese name only matches when it is the game's Chinese Steam store name; when it misses, search for the English title and run again.
 - `--platform`: `linux` for Linux and the Steam Deck, `mac` for a Mac, `all` when the user did not say. Default `all`.
 - `--chip`: on a Mac, the user's chip when they said it (`M1`, `M2 Pro`, `M4 Max`); only reports from that chip are listed, with their count. `M1` includes M1 Pro, Max and Ultra.
