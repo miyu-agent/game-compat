@@ -16,7 +16,7 @@
 | Steam Deck | Steam（Valve 的测试） | `已验证`、`可游玩`、`不支持`，以及 Valve 给出的原因 |
 | Mac | MacGamingDB | 评级、报告数、玩家使用的运行方式（原生、CrossOver、Parallels），以及最近几份报告：使用的芯片、转译层、帧数、画质、备注 |
 
-技能里的脚本由 AI 在 `shell` 里运行，你也可以自己运行，例如：
+技能里的脚本由 AI 在 `shell` 里运行（在 Windows 上用 `python` 代替 `python3`），你也可以自己运行，例如：
 
 ```sh
 python3 skills/game-compat/scripts/game_compat.py "Elden Ring" --platform mac

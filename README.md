@@ -16,7 +16,7 @@ This is a skill package for Miyu. It provides one skill, `game-compat`, which ch
 | Steam Deck | Steam (Valve's testing) | `已验证` (Verified), `可游玩` (Playable), `不支持` (Unsupported), and the reasons Valve gives |
 | Mac | MacGamingDB | The rating, the number of reports, how players run the game (native, CrossOver, Parallels), and the latest few reports: the chip, the translation layer, the frame rate, the graphics settings, notes |
 
-The AI runs the skill's script in `shell`, and you can also run it yourself, for example:
+The AI runs the skill's script in `shell` (on Windows with `python` instead of `python3`), and you can also run it yourself, for example:
 
 ```sh
 python3 skills/game-compat/scripts/game_compat.py "Elden Ring" --platform mac
